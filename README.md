@@ -6,12 +6,9 @@ Kuis kepribadian animanga berbahasa Indonesia dengan sistem penilaian **4 sumbu 
 
 ## Preview
 
-&lt;p&gt;
-  &lt;img src=&quot;preview-awal.png&quot; alt=&quot;Preview Halaman Awal Generator KTP Wibu&quot; width=&quot;100%&quot; /&gt;
-&lt;/p&gt;
-&lt;p&gt;
-  &lt;img src=&quot;preview-hasil.png&quot; alt=&quot;Preview Hasil Kartu KTP Wibu&quot; width=&quot;100%&quot; /&gt;
-&lt;/p&gt;
+[preview-awal.png]
+
+[preview-hasil.png]
 
 ## Fitur Utama
 
