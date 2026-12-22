@@ -7,10 +7,10 @@ Kuis kepribadian animanga berbahasa Indonesia dengan sistem penilaian **4 sumbu 
 ## Preview
 
 <p>
-  <img src="markas.png" alt="Preview Halaman Markas" width="100%" />
+  <img src="preview-awal.png" alt="Preview Halaman Markas" width="100%" />
 </p>
 <p>
-  <img src="kerjasama.png" alt="Preview Halaman Kerja Sama" width="100%" />
+  <img src="preview-hasil.png" alt="Preview Halaman Kerja Sama" width="100%" />
 </p>
 
 ## Fitur Utama
